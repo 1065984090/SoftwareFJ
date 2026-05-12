@@ -1,0 +1,9 @@
+El nombre del cliente está vacío
+El nombre del cliente está vacío
+La duración debe ser mayor que cero
+El nombre del cliente está vacío
+El nombre del cliente está vacío
+No se puede procesar una reserva cancelada
+El nombre del cliente está vacío
+La duración debe ser mayor que cero
+No se puede procesar una reserva cancelada
